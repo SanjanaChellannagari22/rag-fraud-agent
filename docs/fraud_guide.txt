@@ -1,0 +1,23 @@
+Fraud Detection Guide
+
+Common types of financial fraud:
+
+1. Credit Card Fraud
+Credit card fraud occurs when someone uses a stolen or counterfeit card to make unauthorized purchases. Signs include unusual transaction locations, multiple small transactions in short time, and purchases in foreign countries.
+
+2. Account Takeover Fraud
+This happens when a fraudster gains access to a legitimate account. Warning signs include password reset requests, login from new devices, and changes to contact information.
+
+3. Transaction Laundering
+Criminals process illegal payments through legitimate-looking transactions. Signs include unusually high transaction volumes, transactions just below reporting thresholds, and inconsistent business patterns.
+
+4. Identity Theft
+Fraudsters steal personal information to open new accounts or take over existing ones. Warning signs include new accounts the customer didn't open, hard credit inquiries the customer didn't initiate.
+
+5. Phishing Attacks
+Criminals trick users into revealing credentials through fake emails or websites. Organizations should monitor for credential stuffing attacks and unusual login patterns.
+
+Risk Scoring:
+- Low risk: transactions under $1000, known location, normal frequency
+- Medium risk: transactions $1000-$10000, slightly unusual pattern
+- High risk: transactions over $10000, unknown location, high frequency

@@ -1,0 +1,30 @@
+Risk Scoring Guide
+
+Transaction Risk Levels:
+
+Low Risk Transactions:
+- Amount below $1000
+- Transaction in known location
+- Normal frequency pattern
+- Device and IP match previous history
+- Transaction during business hours
+
+Medium Risk Transactions:
+- Amount between $1000 and $10000
+- Slightly unusual location
+- New device detected
+- Transaction outside normal hours
+- Multiple transactions in short period
+
+High Risk Transactions:
+- Amount above $10000
+- Unknown or foreign location
+- High velocity transactions
+- Multiple failed authentication attempts
+- Transaction inconsistent with customer profile
+
+Risk Score Calculation:
+Each factor adds points to the risk score.
+Score 0-30: Low risk, approve automatically
+Score 31-70: Medium risk, flag for review
+Score 71-100: High risk, block and investigate

@@ -1,0 +1,22 @@
+Fraud Prevention Best Practices
+
+1. Multi-Factor Authentication (MFA)
+Always require MFA for high-value transactions. SMS codes, authenticator apps, and biometrics are common methods. MFA reduces account takeover fraud by 99%.
+
+2. Real-Time Transaction Monitoring
+Monitor all transactions in real time using ML models. Flag anomalies immediately. Key metrics to monitor: transaction velocity, location changes, device fingerprints.
+
+3. Customer Education
+Educate customers about phishing attacks. Send regular alerts about suspicious activity. Provide easy ways to report fraud.
+
+4. Data Encryption
+Encrypt all sensitive customer data at rest and in transit. Use TLS 1.3 for all communications. Never store raw card numbers.
+
+5. Fraud Response Plan
+Have a clear incident response plan. Steps: detect, contain, investigate, notify, recover. Time to respond is critical — every minute costs money.
+
+6. Machine Learning Models
+Use ML models to detect unusual patterns. Train on historical fraud data. Retrain models regularly as fraud patterns evolve. Common algorithms: Random Forest, XGBoost, Neural Networks.
+
+7. Velocity Checks
+Limit number of transactions per hour per account. Flag accounts with sudden spikes in activity. Block cards after 3 failed PIN attempts.
